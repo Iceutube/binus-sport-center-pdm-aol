@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Anton", Impact, Haettenschweiler, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.font-display {
+  font-family: "Anton", Impact, Haettenschweiler, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.font-mono-code {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* Tactile 3D button presses matching Figma prototype */
+.btn-amber {
+  background-color: #f39200;
+  color: #ffffff;
+  box-shadow: 0 3px 0 #c27200;
+  transition: transform 0.12s ease, background-color 0.12s ease, box-shadow 0.12s ease;
+}
+.btn-amber:hover:not(:disabled) {
+  background-color: #ff9f0f;
+}
+.btn-amber:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #c27200;
+}
+.btn-amber:disabled {
+  background-color: #efc07d;
+  box-shadow: 0 3px 0 #cfa062;
+  cursor: not-allowed;
+}
+
+.btn-blue {
+  background-color: #1659c7;
+  color: #ffffff;
+  box-shadow: 0 3px 0 #0d3e8f;
+  transition: transform 0.12s ease, background-color 0.12s ease, box-shadow 0.12s ease;
+}
+.btn-blue:hover:not(:disabled) {
+  background-color: #1d66de;
+}
+.btn-blue:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #0d3e8f;
+}
+
+.btn-red {
+  background-color: #d9232e;
+  color: #ffffff;
+  box-shadow: 0 3px 0 #9f161f;
+  transition: transform 0.12s ease, background-color 0.12s ease, box-shadow 0.12s ease;
+}
+.btn-red:hover:not(:disabled) {
+  background-color: #e62b36;
+}
+.btn-red:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #9f161f;
+}
+
+.btn-terracotta {
+  background-color: #be604d;
+  color: #ffffff;
+  box-shadow: 0 3px 0 #964535;
+  transition: transform 0.12s ease, background-color 0.12s ease, box-shadow 0.12s ease;
+}
+.btn-terracotta:hover:not(:disabled) {
+  background-color: #cd6a56;
+}
+.btn-terracotta:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #964535;
+}
+
+.btn-cyan {
+  background-color: #0095d9;
+  color: #ffffff;
+  box-shadow: 0 3px 0 #006ea1;
+  transition: transform 0.12s ease, background-color 0.12s ease, box-shadow 0.12s ease;
+}
+.btn-cyan:hover:not(:disabled) {
+  background-color: #05a4ed;
+}
+.btn-cyan:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #006ea1;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
