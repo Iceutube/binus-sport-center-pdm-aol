@@ -2,7 +2,12 @@
 
 Prototype interaktif reservasi fasilitas olahraga BINUS University @Malang (Next.js + React, tanpa database — seluruh state berjalan di memori browser).
 
-## Cara Jalankan (Testing Mandiri)
+## Live Website
+Langsung buka dan coba prototype-nya di browser tanpa perlu install apa pun:
+
+👉 **[Buka BINUS Sport Center @Malang](https://binus-sport-center.vercel.app)** (`https://binus-sport-center.vercel.app`)
+
+## Jalankan Secara Lokal (Opsional)
 
 ### Opsi 1 — Paling Cepat (Windows)
 Double-click **`start.bat`** di folder ini. Script otomatis install dependency (jika belum ada), menjalankan server Next.js, dan membuka **http://localhost:3000** di browser.
